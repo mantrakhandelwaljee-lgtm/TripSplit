@@ -68,7 +68,7 @@
   border-radius: 9px;
 }
 .icon-button:hover {
-  background: #e7f0e9;
+  background: #e6fffb;
 }
 .quiet-button {
   display: inline-flex;
@@ -85,7 +85,7 @@
 }
 .quiet-button:hover {
   color: var(--accent);
-  background: #e7f1e9;
+  background: #e6fffb;
 }
 .inline-link {
   display: inline-flex;
@@ -140,7 +140,7 @@
   font-size: 24px;
   letter-spacing: -0.9px;
   font-weight: 750;
-  color: #164a3f;
+  color: #134e4a;
 }
 .brand-mark {
   display: inline-flex;
@@ -149,8 +149,8 @@
   width: 37px;
   height: 37px;
   border-radius: 11px;
-  background: #d8ece0;
-  color: #176b51;
+  background: #ccfbf1;
+  color: #0f766e;
 }
 .wordmark-dot {
   color: #15816a;
@@ -159,8 +159,8 @@
 .entry-page {
   min-height: 100svh;
   background:
-    radial-gradient(ellipse at 20% 25%, #e0f4e7 0, transparent 60%),
-    linear-gradient(125deg, #f6faf5, #edf6f0 60%, #dceee5);
+    radial-gradient(ellipse at 20% 25%, #ecfdf5 0, transparent 60%),
+    linear-gradient(125deg, #ecfdf5, #f0fdfa 60%, #cffafe);
 }
 .entry-header {
   height: 100px;
@@ -460,11 +460,11 @@
 }
 .app-shell {
   min-height: 100svh;
-  background: linear-gradient(110deg, #f2f7f2, #eff5f1);
+  background: linear-gradient(110deg, #ecfdf5, #e0f7f7);
 }
 .topbar {
   height: 76px;
-  border-bottom: 1px solid #dce8de;
+  border-bottom: 1px solid #ccebe4;
   display: flex;
   align-items: center;
   padding: 0 32px;
@@ -519,7 +519,7 @@
   position: sticky;
   top: 76px;
   padding: 30px 18px 20px;
-  border-right: 1px solid #dce8de;
+  border-right: 1px solid #ccebe4;
   display: flex;
   flex-direction: column;
 }
@@ -580,7 +580,7 @@
   background: #e7f0e8;
 }
 .sidebar nav > button.active {
-  background: #dceee2;
+  background: #ccfbf1;
   color: #165b43;
   font-weight: 650;
 }
@@ -607,7 +607,7 @@
 }
 .group-avatars .avatar {
   margin-left: -7px;
-  border: 2px solid #f3f8f2;
+  border: 2px solid #f0fdfa;
 }
 .group-avatars .avatar:first-child {
   margin-left: 0;
@@ -755,7 +755,7 @@
   min-height: 204px;
   border-radius: 20px;
   overflow: hidden;
-  background: #e0eee0;
+  background: #d5f7ed;
   position: relative;
   margin-bottom: 25px;
 }
@@ -813,7 +813,7 @@
 }
 .banner-map {
   position: relative;
-  background: #d8e9d4;
+  background: #ccfbf1;
   min-width: 0;
   overflow: hidden;
 }
@@ -826,16 +826,16 @@
   object-fit: cover;
 }
 .map-road {
-  stroke: #f2f7e9;
+  stroke: #f8fffd;
   stroke-width: 20;
 }
 .map-road.secondary-road {
   stroke-width: 12;
-  stroke: #eaf3e2;
+  stroke: #e6fffb;
 }
 .map-label {
   position: absolute;
-  background: #f8fff1df;
+  background: #f0fdfadf;
   padding: 4px 7px;
   border-radius: 5px;
   font-size: 11px;
@@ -865,7 +865,7 @@
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   background: #ffffffad;
-  border: 1px solid #e0e9df;
+  border: 1px solid #ccebe4;
   border-radius: 16px;
   margin-bottom: 25px;
   padding: 23px 0;
@@ -875,7 +875,7 @@
   display: flex;
   flex-direction: column;
   gap: 9px;
-  border-right: 1px solid #e0e9df;
+  border-right: 1px solid #ccebe4;
 }
 .metric-strip > div:last-child {
   border: 0;
@@ -907,7 +907,7 @@
 }
 .panel {
   background: #ffffffba;
-  border: 1px solid #e0e9df;
+  border: 1px solid #ccebe4;
   border-radius: 16px;
   overflow: hidden;
   min-width: 0;
@@ -945,7 +945,7 @@
   justify-content: space-between;
   gap: 14px;
   padding: 13px 22px;
-  border-top: 1px solid #e5ece3;
+  border-top: 1px solid #d8eee7;
   margin-top: 8px;
   min-height: 51px;
   font-size: 11px;
@@ -1092,7 +1092,7 @@
 }
 .suggestion {
   padding: 17px 0;
-  border-top: 1px solid #e5ece3;
+  border-top: 1px solid #d8eee7;
 }
 .suggestion > div:first-child {
   display: flex;
@@ -1164,7 +1164,7 @@
   width: 100%;
   background: none;
   border: 0;
-  border-bottom: 1px solid #e9eee5;
+  border-bottom: 1px solid #def1eb;
   text-align: left;
 }
 .expense-row:last-child {
@@ -1252,18 +1252,18 @@
 }
 .bar-track {
   height: 5px;
-  background: #edf2e7;
+  background: #e4f8f2;
   border-radius: 5px;
   overflow: hidden;
 }
 .bar-track > span {
   height: 100%;
   display: block;
-  background: #5f9e77;
+  background: #0d9488;
   border-radius: 5px;
 }
 .category-line:first-child .bar-track > span {
-  background: #287451;
+  background: #0f766e;
 }
 .activity-list {
   list-style: none;
@@ -1338,8 +1338,8 @@
   justify-content: space-between;
   align-items: center;
   padding: 20px 23px;
-  background: #f4f8ef;
-  border-top: 1px solid #e2eadf;
+  background: #f0fdfa;
+  border-top: 1px solid #ccebe4;
   font-size: 13px;
 }
 .expense-total strong {
@@ -1352,7 +1352,7 @@
   align-items: center;
   padding: 26px;
   border-radius: 16px;
-  background: #e2eee0;
+  background: #ccfbf1;
   margin-bottom: 24px;
 }
 .balance-intro > svg {
@@ -1407,7 +1407,7 @@
 }
 .balance-table td {
   padding: 17px 24px;
-  border-top: 1px solid #e6ede0;
+  border-top: 1px solid #d8eee7;
   text-align: right;
 }
 .balance-table td:first-child {
@@ -1450,7 +1450,7 @@
   gap: 6px;
   color: #46704a;
   font-size: 11px;
-  background: #e7f0e2;
+  background: #d1fae5;
   border-radius: 7px;
   padding: 7px 9px;
   white-space: nowrap;
@@ -1495,7 +1495,7 @@
   justify-content: space-between;
   gap: 20px;
   padding: 28px 30px;
-  background: #e2eee0;
+  background: #ccfbf1;
   border-radius: 17px;
   margin-bottom: 24px;
 }
@@ -1577,7 +1577,7 @@
   display: flex;
   gap: 12px;
   align-items: center;
-  background: #e4eee3;
+  background: #dcfce7;
   padding: 10px 16px;
   border-radius: 11px;
   margin-bottom: 24px;
@@ -2014,7 +2014,7 @@
   display: flex;
   justify-content: space-between;
   padding: 20px;
-  background: #e5f0df;
+  background: #ccfbf1;
   border-radius: 11px;
   font-size: 13px;
 }
@@ -2913,5 +2913,174 @@
 @media (max-width: 1100px) {
   .day-chart text {
     font-size: 22px;
+  }
+}
+
+/* RoadTrip's original emerald → teal → cyan world, with an authored type system. */
+.app-shell {
+  background: linear-gradient(135deg, #ecfdf5 0%, #f0fdfa 52%, #cffafe 100%);
+}
+.entry-page {
+  background:
+    radial-gradient(ellipse at 16% 22%, #d1fae5 0, transparent 58%),
+    linear-gradient(135deg, #ecfdf5, #f0fdfa 52%, #cffafe);
+}
+.wordmark {
+  font-weight: 800;
+  letter-spacing: -0.045em;
+}
+.entry-copy h1 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+.entry-copy h1 span {
+  color: #0f766e;
+}
+.page-heading h1 {
+  font-weight: 750;
+  line-height: 1.18;
+}
+.panel-heading h2 {
+  font-size: 17px;
+  line-height: 1.3;
+}
+.sidebar nav > button.active {
+  background: #ccfbf1;
+  color: #115e59;
+}
+.brand-mark {
+  background: #ccfbf1;
+  color: #0f766e;
+}
+.topbar {
+  background: #ffffffa6;
+  border-bottom-color: #bde9df;
+}
+.sidebar {
+  border-right-color: #c6e9e2;
+}
+.panel,
+.metric-strip {
+  background: #ffffffb8;
+  border-color: #c6e9e2;
+}
+.entry-card {
+  background: #ffffffb3;
+}
+.metric-strip strong,
+.balance-intro > strong,
+.expense-total strong,
+.payment-amount,
+.summary-top strong,
+.expense-detail-total strong,
+.amount-entry input {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums lining-nums;
+  letter-spacing: -0.02em;
+}
+.metric-strip .your-balance strong {
+  color: #0f766e;
+}
+.banner-content h2 {
+  font-family: var(--font-display);
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+.banner-content p,
+.map-label,
+.map-schematic {
+  color: #356c60;
+}
+.bar-track > span {
+  background: #0d9488;
+}
+.category-line:first-child .bar-track > span {
+  background: #0f766e;
+}
+.stop-title h3 {
+  font-family: var(--font-sans);
+}
+.subtle,
+.expense-identity small,
+.expense-value small,
+.activity-list small,
+.trip-context,
+.travel-leg,
+.stop-times,
+.metric-strip small,
+.workspace-footer {
+  font-size: 12px;
+}
+.stop-note,
+.dialog-description {
+  max-width: 65ch;
+}
+@media (max-width: 640px) {
+  .entry-copy h1 {
+    font-size: clamp(40px, 12vw, 54px);
+    line-height: 1.06;
+  }
+  .entry-copy > p {
+    font-size: 16px;
+  }
+  .page-heading h1 {
+    font-size: 25px;
+  }
+  .panel-heading h2 {
+    font-size: 16px;
+  }
+  .settlement-panel .panel-heading h2 {
+    font-size: 15px;
+  }
+  .banner-content h2 {
+    font-size: 20px;
+  }
+}
+/* Size the two deliberate hero lines to Syne's wide letterforms. */
+.entry-copy {
+  container-type: inline-size;
+}
+.entry-copy h1 {
+  font-size: clamp(30px, 10cqw, 64px);
+}
+@media (max-width: 640px) {
+  .entry-copy h1 {
+    font-size: clamp(30px, 10cqw, 54px);
+  }
+}
+@media (max-width: 360px) {
+  .topbar .wordmark {
+    font-size: 18px;
+    gap: 6px;
+  }
+  .topbar .brand-mark {
+    width: 28px;
+    height: 28px;
+  }
+  .topbar-actions {
+    gap: 4px;
+  }
+  .topbar-actions .quiet-button,
+  .mobile-settings {
+    min-width: 32px;
+    padding: 6px;
+  }
+  .page-heading {
+    flex-wrap: wrap;
+  }
+  .page-heading > div {
+    flex-basis: 100%;
+  }
+  .page-heading > .button {
+    margin-top: 0;
+  }
+  .metric-strip strong {
+    font-size: 21px;
+  }
+  .banner-button {
+    font-size: 10px;
+    padding-inline: 7px;
+    gap: 3px;
   }
 }

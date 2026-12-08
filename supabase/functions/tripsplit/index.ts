@@ -1,4 +1,4 @@
-import { createClient } from 'npm:@supabase/supabase-js@2';
+import { createClient } from 'npm:@supabase/supabase-js@2.120.0';
 import { createService } from '../_shared/service.js';
 import { AppError } from '../_shared/domain.js';
 

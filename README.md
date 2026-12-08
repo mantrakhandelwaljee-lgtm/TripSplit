@@ -2,7 +2,7 @@
 
 **Good trips. Fair shares.** A collaborative group-trip planner with editable multi-stop routes, six travel modes, fair expense splitting, live balances, and deterministic settlement.
 
-TripSplit adapts [RoadTrip](https://github.com/mantrakhandelwaljee-lgtm/road-trip-app), preserving its mint/teal web identity, dark/green Expo driver app, PIN/QR invitations, passenger suggestions, admin approvals, and optional Maps handoff. The complete hackathon flow is accessible in the web app without installing anything.
+TripSplit adapts [RoadTrip](https://github.com/mantrakhandelwaljee-lgtm/road-trip-app), preserving its mint/teal web identity, dark/green Expo driver app, PIN/QR invitations, passenger suggestions, admin approvals, and optional Maps handoff. Typography pairs locally bundled Syne headings with DM Sans for controls and money. The complete hackathon flow is accessible in the web app without installing anything.
 
 > Deployment status: source is Vercel-ready; configure the fresh Supabase project and the two required public environment variables before deploying. This repository does not claim an unverified live URL.
 
@@ -55,10 +55,10 @@ To test two independent identities locally, use `127.0.0.1:5173` in one browser 
 
 ```sh
 # Install/use the Supabase CLI through its official package or binary.
-npx supabase login
-npx supabase link --project-ref YOUR_PROJECT_REF
-npx supabase db push
-npx supabase functions deploy tripsplit --no-verify-jwt
+npx supabase@3 login
+npx supabase@3 link --project-ref YOUR_PROJECT_REF
+npx supabase@3 db push --remote --yes
+npx supabase@3 functions deploy tripsplit --no-verify-jwt --yes
 ```
 
 `--no-verify-jwt` disables the legacy gateway JWT check only: the function still authenticates **every request** with `auth.getUser(token)` before reading/writing. Anonymous API keys are not accepted as user identity. Do not remove that check.

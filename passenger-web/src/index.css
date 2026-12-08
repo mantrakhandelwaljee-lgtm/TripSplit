@@ -1,20 +1,23 @@
 @import 'tailwindcss';
+@import '@fontsource-variable/syne';
+@import '@fontsource-variable/dm-sans/standard.css';
 @theme {
-  --font-sans: 'Avenir Next', 'Segoe UI', system-ui, sans-serif;
+  --font-sans: 'DM Sans Variable', 'Segoe UI', system-ui, sans-serif;
+  --font-display: 'Syne Variable', 'DM Sans Variable', system-ui, sans-serif;
 }
 :root {
   font-family: var(--font-sans);
-  color: #173c36;
-  background: #eef5f1;
+  color: #134e4a;
+  background: #f0fdfa;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
-  --ink: #173c36;
-  --muted: #4f685e;
+  --ink: #134e4a;
+  --muted: #426e67;
   --accent: #0f766e;
-  --accent-dark: #105c54;
+  --accent-dark: #115e59;
   --surface: #fff;
-  --line: #dce8e1;
+  --line: #c6e9e2;
   --danger: #a6383c;
   --radius: 20px;
 }
@@ -56,19 +59,19 @@ button {
 button:focus-visible,
 a:focus-visible,
 summary:focus-visible {
-  outline: 3px solid #bc841e;
+  outline: 3px solid #d97706;
   outline-offset: 4px;
 }
 input:focus,
 select:focus,
 textarea:focus {
-  outline: 3px solid #d1e8d6;
+  outline: 3px solid #fbbf2440;
   outline-offset: 1px;
-  border-color: #2a8c7a;
+  border-color: #d97706;
 }
 ::selection {
-  background: #b9e4cf;
-  color: #123f32;
+  background: #99f6e4;
+  color: #134e4a;
 }
 input,
 textarea {
@@ -76,7 +79,7 @@ textarea {
 }
 input::placeholder,
 textarea::placeholder {
-  color: #6c7d75;
+  color: #52736d;
   opacity: 1;
 }
 input[type='checkbox'] {
@@ -84,7 +87,7 @@ input[type='checkbox'] {
 }
 * {
   scrollbar-width: thin;
-  scrollbar-color: #abcab9 transparent;
+  scrollbar-color: #8ccfc3 transparent;
 }
 h1,
 h2,
@@ -102,4 +105,21 @@ svg {
 }
 strong {
   font-weight: 650;
+}
+
+/* Display voice and operational text have separate, predictable jobs. */
+h1,
+.wordmark,
+.panel-heading h2,
+.dialog-top h2,
+.entry-card h2 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+p {
+  text-wrap: pretty;
+}
+body {
+  font-optical-sizing: auto;
 }
